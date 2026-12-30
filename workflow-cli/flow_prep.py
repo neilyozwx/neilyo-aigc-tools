@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Copyright 2026 Neilyo (@neilyozwx) <https://github.com/neilyozwx/neilyo-aigc-tools>
+# SPDX-License-Identifier: Apache-2.0
+# Free for personal & commercial use — attribution to Neilyo (@neilyozwx) required (see NOTICE).
 """Google Flow Ingredient cutter & 16:9 integer resolution normalizer.
 
 Subcommands:

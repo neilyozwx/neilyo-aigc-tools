@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Copyright 2026 Neilyo (@neilyozwx) <https://github.com/neilyozwx/neilyo-aigc-tools>
+# SPDX-License-Identifier: Apache-2.0
+# Free for personal & commercial use — attribution to Neilyo (@neilyozwx) required (see NOTICE).
 """skillctl — T3 Code 技能清单 / 更新检查 / 手动升级 / 每周自动检查。
 
 数据来源：

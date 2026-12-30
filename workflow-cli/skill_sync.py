@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Copyright 2026 Neilyo (@neilyozwx) <https://github.com/neilyozwx/neilyo-aigc-tools>
+# SPDX-License-Identifier: Apache-2.0
+# Free for personal & commercial use — attribution to Neilyo (@neilyozwx) required (see NOTICE).
 """Cross-platform AI skill matrix auditor, doctor, and safe dry-run-first sync tool.
 
 Scans: ~/.agents/skills, ~/.t3/skills, ~/.codex/skills, ~/.workbuddy/skills, ~/.claude/skills,

@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Copyright 2026 Neilyo (@neilyozwx) <https://github.com/neilyozwx/neilyo-aigc-tools>
+# SPDX-License-Identifier: Apache-2.0
+# Free for personal & commercial use — attribution to Neilyo (@neilyozwx) required (see NOTICE).
 """Media delivery QC inspector for AIGC video and storyboard assets.
 
 Detects real historical failure modes from 2026 production:

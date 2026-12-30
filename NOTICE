@@ -1,0 +1,39 @@
+Neilyo AIGC Tools
+Copyright 2026 Neilyo (@neilyozwx)
+
+Official Repository: https://github.com/neilyozwx/neilyo-aigc-tools
+Companion Skills Hub: https://github.com/neilyozwx/neilyo-skills
+Author Profile:       https://github.com/neilyozwx
+
+This product includes zero-dependency CLI utilities developed by Neilyo
+(@neilyozwx) for multi-agent skill management, AIGC ingredient slicing, and
+automated media delivery QC.
+
+Covered Modules:
+  - skill-manager/skillctl.py
+  - workflow-cli/flow_prep.py
+  - workflow-cli/media_qc.py
+  - workflow-cli/skill_sync.py
+
+Licenses:
+  - Source code & scripts: Apache License, Version 2.0 (LICENSE)
+  - Documentation & README files: Creative Commons Attribution 4.0
+    International (LICENSE-CC-BY-4.0)
+
+Attribution Requirements (Commercial Use, Redistribution, Demos, Courses):
+  Free for both personal and commercial use. When redistributing, using in
+  commercial deliveries, presenting publicly, or embedding into paid products
+  or courses, you MUST keep this NOTICE and visibly credit the source:
+
+  中文署名示例：
+  本项目/工具链部分模块基于 Neilyo (@neilyozwx) 开源的 Neilyo AIGC Tools
+  （https://github.com/neilyozwx/neilyo-aigc-tools），遵循 Apache-2.0 / CC BY 4.0 协议。
+
+  English Attribution Example:
+  Portions of this toolchain/project are based on Neilyo AIGC Tools by Neilyo
+  (@neilyozwx) — https://github.com/neilyozwx/neilyo-aigc-tools (Apache-2.0 / CC BY 4.0).
+
+Trademark Notice:
+  The "Neilyo" name, geometric "N" studio emblem, and avatar are retained by
+  the author and may not be used to imply official endorsement or to republish
+  unmodified tools as an official Neilyo release.
