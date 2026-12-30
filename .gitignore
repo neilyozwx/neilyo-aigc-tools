@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+state.json
+sources.json
+dashboard.html
+logs/
+*.log
+.env
+.env.*

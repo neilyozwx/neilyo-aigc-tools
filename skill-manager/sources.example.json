@@ -1,0 +1,54 @@
+{
+  "appkit-interop": {
+    "source": "coderabbitai/codex-plugin",
+    "path": "plugins/build-macos-apps/skills/appkit-interop"
+  },
+  "build-run-debug": {
+    "source": "coderabbitai/codex-plugin",
+    "path": "plugins/build-macos-apps/skills/build-run-debug"
+  },
+  "liquid-glass": {
+    "source": "coderabbitai/codex-plugin",
+    "path": "plugins/build-macos-apps/skills/liquid-glass"
+  },
+  "packaging-notarization": {
+    "source": "coderabbitai/codex-plugin",
+    "path": "plugins/build-macos-apps/skills/packaging-notarization"
+  },
+  "signing-entitlements": {
+    "source": "coderabbitai/codex-plugin",
+    "path": "plugins/build-macos-apps/skills/signing-entitlements"
+  },
+  "swiftpm-macos": {
+    "source": "coderabbitai/codex-plugin",
+    "path": "plugins/build-macos-apps/skills/swiftpm-macos"
+  },
+  "swiftui-patterns": {
+    "source": "coderabbitai/codex-plugin",
+    "path": "plugins/build-macos-apps/skills/swiftui-patterns"
+  },
+  "telemetry": {
+    "source": "coderabbitai/codex-plugin",
+    "path": "plugins/build-macos-apps/skills/telemetry"
+  },
+  "test-triage": {
+    "source": "coderabbitai/codex-plugin",
+    "path": "plugins/build-macos-apps/skills/test-triage"
+  },
+  "view-refactor": {
+    "source": "coderabbitai/codex-plugin",
+    "path": "plugins/build-macos-apps/skills/view-refactor"
+  },
+  "window-management": {
+    "source": "coderabbitai/codex-plugin",
+    "path": "plugins/build-macos-apps/skills/window-management"
+  },
+  "gflow-cli": {
+    "source": "ffroliva/gflow-cli",
+    "path": "skills/gflow-cli"
+  },
+  "video-production": {
+    "source": "ffroliva/gflow-cli",
+    "path": "skills/video-production"
+  }
+}
